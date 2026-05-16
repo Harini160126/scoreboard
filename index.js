@@ -28,4 +28,9 @@ function add3(){
         guestscore+=3
             guestEl.textContent=guestscore
               }
-  
+  function setzero(){
+    homeEl.textContent=0
+    guestEl.textContent=0
+    homescore=0
+    guestscore=0
+  }
